@@ -1,0 +1,26 @@
+Exception: Access Violation (code 0xc0000005) at address 6EC6AA7D in thread 112C
+Module: igdumdim32.dll
+Logical Address: 0001:000C9A7D
+
+0019F530 6EC6AA7D @GTPIN_IGC_PrepareForGTPin@20+98CDD [(Unknown File Name)(0)+0x00000000]
+Params: 00000001 0019F5D0 0098AF78 0090F210
+
+
+EAX:00000000 EBX:00000000 ECX:00000000 EDX:00000120 ESI:0E1F9B00 EDI:00000000
+EIP:6EC6AA7D ESP:0019F39C  EBP:0019F530
+CS:0023 SS:002B DS:002B ES:002B FS:0053 GS:002B
+Flags:00010202
+
+Windows Ver: NT 6.2  Build 9200
+DDraw Ver: 10.0.10586.0
+DSound Ver: 10.0.10586.0
+
+Product: PlantsVsZombies
+Version: 1.0.0.1051
+Time Loaded: 00:00:56
+Fullscreen: Yes
+Primary ThreadId: 112C
+Times Played: 0
+Build Num: 0
+Build Date: 
+

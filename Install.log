@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<InstallLog>
+	<InstallName>Plants vs. Zombies</InstallName>
+	<AppDataSuffix>%InstallGroup%\%ProdName%</AppDataSuffix>
+	<UninstallDeltree>C:\Program Files\PopCap Games\Plants vs. Zombies</UninstallDeltree>
+	<UninstallDeltree>%ProgramDataFolder%</UninstallDeltree>
+	<UninstallDeltree>C:\Documents and Settings\All Users\Ãëàâíîå ìåíþ\Ïðîãðàììû\PopCap Games\Plants vs. Zombies</UninstallDeltree>
+	<UserDirectory>%ProgramDataFolder%\userdata</UserDirectory>
+	<UserDirectory>C:\Program Files\PopCap Games\Plants vs. Zombies\userdata</UserDirectory>
+	<UninstallDelRegKey>HKLM\SOFTWARE\PopCap\PlantsVsZombies</UninstallDelRegKey>
+	<UninstallDelRegKey>HKCU\SOFTWARE\PopCap\PlantsVsZombies</UninstallDelRegKey>
+	<UserRegKey>HKCU\SOFTWARE\PopCap\PlantsVsZombies</UserRegKey>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\bass.dll</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\box_art.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\box_art_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\drm.xml</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\drm.xml.sig</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Arial10.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Arial10Bold.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Arial12Bold.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Arial9.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Arial9Bold.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Calibri11.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Calibri11_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Calibri12.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\Calibri12_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium14.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium14_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium18.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium18_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium20.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium20_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium24.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesMedium24_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesRegular14.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\OmnesRegular14_layer0_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\_Arial10.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\_Arial10Bold.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\_Arial12Bold.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\_Arial9.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\fonts\_Arial9Bold.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\help.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_label.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\already_purchased_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\bbb.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_help.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_help_down.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_help_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_security.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_security_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_security_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\btn_security_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\bullet_short.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\bullet_tall.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\popcap_logo.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\common\popcap_logo_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_buy_now_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_play_trial_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_next.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_next_down.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_next_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_pause_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_play_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_prev.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_prev_down.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\btn_screenshot_prev_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\intro_bg.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\play_reflection.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\screenshot_bg.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\intro\screenshot_bg_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\btn_close.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\btn_close_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\btn_close_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\btn_close_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\modal_bg.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\modal_overlay.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\modal\modal_overlay_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_buy_now_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\btn_get_more_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\outro_bg.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\try_more_boxes.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\outro\try_more_boxes_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_already_purchased.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_already_purchased_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_already_purchased_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_already_purchased_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_cancel_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_continue_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_enter_key_manual_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_lost_email_rec_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_receipt_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_register_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\btn_retry_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\connecting.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\connecting_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\editbox_bg.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\editbox_bg_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\error_bg.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\error_bg_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\green_check.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\green_check_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\have_reg_key.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\internet.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\internet_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\lost_your_email.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\monitor.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\monitor_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\reg_bg.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\success.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\registration\success_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_continue_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_done_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_downloadnow_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_install_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\updatebtn_nothanks_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_dialog.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_dlinprogress.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_dlinprogress_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_installerror.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_installerror_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_installsuccess.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_installsuccess_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\images\update\update_text.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Bullets.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\ClassLink.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Common.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Consts.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Default.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\DProps.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\DRMApp.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\DRMButtonWidget.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Layout.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\LuaApp.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\LuaCommonWidgets.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\LuaWidget.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\main.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\Screen.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\TextletWidget.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\UpdateAvailableDialog.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\UpdateBackdrop.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\UpdateDetails.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\scripts\UpdateDownloadedDialog.luc</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\common\security.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\drm.xml</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\drm.xml.sig</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot1.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot1_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot2.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot2_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot3.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot3_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot4.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\game_screens\screenshot4_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_next_screenshot_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_play_now_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot_down.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot_down_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot_over.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\btn_prev_screenshot_over_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\home_bg.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\screenshots_background_small.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\screenshots_background_small_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\custom\images\home\screenshot_over.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\esrb.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\logo.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\logo_.gif</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm\price.png</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm.xml</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\drm.xml.sig</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\eula.txt</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\main.pak</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\PlantsVsZombies.dat</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\PlantsVsZombies.exe</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\PopUninstall.exe</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\properties\partner.xml</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\properties\partner.xml.sig</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\properties\partner_logo.jpg</File>
+	<File>C:\Program Files\PopCap Games\Plants vs. Zombies\readme.html</File>
+	<GameExplorerGuid>{ADD6BA88-A0C5-42C7-98DE-F0C4B79F3754}</GameExplorerGuid>
+	<UninstallDeltree>C:\Documents and Settings\All Users\Application Data\Microsoft\Windows\GameExplorer\{ADD6BA88-A0C5-42C7-98DE-F0C4B79F3754}</UninstallDeltree>
+	<UninstallDelRegKey>HKLM\Software\Microsoft\Windows\CurrentVersion\GameUX\GamesToFindOnWindowsUpgrade\{ADD6BA88-A0C5-42C7-98DE-F0C4B79F3754}</UninstallDelRegKey>
+	<Registry>
+		<RegValue>
+			<Key>HKLM\SOFTWARE\PopCap\PlantsVsZombies</Key>
+			<Name>InstallPath</Name>
+		</RegValue>
+		<RegValue>
+			<Key>HKLM\SOFTWARE\PopCap\PlantsVsZombies</Key>
+			<Name>FullInstallPath</Name>
+		</RegValue>
+		<RegValue>
+			<Key>HKLM\SOFTWARE\PopCap\PlantsVsZombies</Key>
+			<Name>RegistryDataLocation</Name>
+		</RegValue>
+	</Registry>
+	<UninstallDelRegKey>HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Plants vs. Zombies</UninstallDelRegKey>
+	<File>%AppFolder%\%GameName%\Play %GameName%.lnk</File>
+	<File>%AppFolder%\%GameName%\View Readme.lnk</File>
+	<File>%AppFolder%\%GameName%\Uninstall %GameName%.lnk</File>
+	<File>%AppFolder%\%GameName%\Visit PopCap.com.url</File>
+	<File>#HasDirectoriesExcept C:\Program Files\PopCap Games,Plants vs. Zombies, | %CommonDesktop%\Play More Great Games!.url</File>
+	<File>#HasDirectoriesExcept C:\Program Files\PopCap Games,Plants vs. Zombies, | C:\Program Files\PopCap Games\moregames.ico</File>
+	<File>%CommonDesktop%\%GameName%.lnk</File>
+	<File>C:\Documents and Settings\All Users\Application Data\Microsoft\Windows\GameExplorer\{ADD6BA88-A0C5-42C7-98DE-F0C4B79F3754}\PlayTasks\0\%GameName%.lnk</File>
+	<Defines>
+		<Define>
+			<Name>GAMEDIR</Name>
+			<Value>Plants vs. Zombies</Value>
+		</Define>
+		<Define>
+			<Name>GAMEEXE</Name>
+			<Value>PlantsVsZombies.exe</Value>
+		</Define>
+		<Define>
+			<Name>GAMENAME</Name>
+			<Value>Plants vs. Zombies</Value>
+		</Define>
+		<Define>
+			<Name>INSTALLGROUP</Name>
+			<Value>PopCap Games</Value>
+		</Define>
+		<Define>
+			<Name>INSTALLNAME</Name>
+			<Value>%GameName%</Value>
+		</Define>
+		<Define>
+			<Name>INSTALLPATH</Name>
+			<Value>%ProgramFiles%\%InstallGroup%</Value>
+		</Define>
+		<Define>
+			<Name>PRODNAME</Name>
+			<Value>PlantsVsZombies</Value>
+		</Define>
+		<Define>
+			<Name>REGGROUP</Name>
+			<Value>PopCap</Value>
+		</Define>
+		<Define>
+			<Name>USERKEYLOCATION</Name>
+			<Value>HKCU</Value>
+		</Define>
+	</Defines>
+</InstallLog>
